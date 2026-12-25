@@ -1,0 +1,34 @@
+Dose items found exactly (%), by document
+version             fixed  raw  verified
+doc                                     
+chili_anthracnose    89.0  0.0     100.0
+chili_fruit_borer    81.0  0.0     100.0
+chili_mite           70.0  0.0     100.0
+tomato_anthracnose   90.0  0.0     100.0
+tomato_fruit_borer   93.0  0.0     100.0
+
+By kind (all 5 documents)
+version   fixed  raw  verified
+kind                          
+amount     92.0  0.0     100.0
+interval   89.0  0.0     100.0
+product    78.0  0.0     100.0
+
+Total dose items: 60
+          sum  count
+version             
+fixed      51     60
+raw         0     60
+verified   60     60
+
+Missed in the fixed version:
+               doc     kind                           item
+ chili_fruit_borer  product                 সাইপারমেথ্রিন,
+ chili_fruit_borer  product                  ডেল্টামেথ্রিন
+ chili_fruit_borer  product        সাইপারমেথ্রিন+প্রপিনোফস
+ chili_anthracnose   amount      প্রতি কেজি বীজে ২.৫ গ্রাম
+        chili_mite   amount প্রতি ১০ লিটার পানিতে ২০ গ্রাম
+        chili_mite interval               ৭ দিন পর ৩য় বার
+        chili_mite  product                       ক্যালথেন
+tomato_fruit_borer  product                        রিপকর্ড
+tomato_anthracnose  product                  কার্বেন্ডাজিম

@@ -1,0 +1,181 @@
+doc,version,kind,item,found
+chili_fruit_borer,raw,interval,১৫ দিন পর,False
+chili_fruit_borer,raw,interval,প্রতি ৩ দিনে,False
+chili_fruit_borer,raw,amount,এক কেজি মেহগনির বীজ,False
+chili_fruit_borer,raw,amount,পাঁচ লিটার পানিতে,False
+chili_fruit_borer,raw,interval,চার-পাঁচ দিন,False
+chili_fruit_borer,raw,amount,২০ গ্রাম সাবান,False
+chili_fruit_borer,raw,amount,পাঁচ গ্রাম সোহাগা,False
+chili_fruit_borer,raw,interval,২০ মিনিট,False
+chili_fruit_borer,raw,amount,পাঁচ গুণ পানিসহ,False
+chili_fruit_borer,raw,amount,শতকরা ১০ ভাগের,False
+chili_fruit_borer,raw,product,নিমবিসিডিন,False
+chili_fruit_borer,raw,product,ডায়াজিনন,False
+chili_fruit_borer,raw,product,"সাইপারমেথ্রিন,",False
+chili_fruit_borer,raw,product,ডেল্টামেথ্রিন,False
+chili_fruit_borer,raw,product,সাইপারমেথ্রিন+প্রপিনোফস,False
+chili_fruit_borer,raw,product,স্পিনোস্যাড,False
+chili_fruit_borer,fixed,interval,১৫ দিন পর,True
+chili_fruit_borer,fixed,interval,প্রতি ৩ দিনে,True
+chili_fruit_borer,fixed,amount,এক কেজি মেহগনির বীজ,True
+chili_fruit_borer,fixed,amount,পাঁচ লিটার পানিতে,True
+chili_fruit_borer,fixed,interval,চার-পাঁচ দিন,True
+chili_fruit_borer,fixed,amount,২০ গ্রাম সাবান,True
+chili_fruit_borer,fixed,amount,পাঁচ গ্রাম সোহাগা,True
+chili_fruit_borer,fixed,interval,২০ মিনিট,True
+chili_fruit_borer,fixed,amount,পাঁচ গুণ পানিসহ,True
+chili_fruit_borer,fixed,amount,শতকরা ১০ ভাগের,True
+chili_fruit_borer,fixed,product,নিমবিসিডিন,True
+chili_fruit_borer,fixed,product,ডায়াজিনন,True
+chili_fruit_borer,fixed,product,"সাইপারমেথ্রিন,",False
+chili_fruit_borer,fixed,product,ডেল্টামেথ্রিন,False
+chili_fruit_borer,fixed,product,সাইপারমেথ্রিন+প্রপিনোফস,False
+chili_fruit_borer,fixed,product,স্পিনোস্যাড,True
+chili_fruit_borer,verified,interval,১৫ দিন পর,True
+chili_fruit_borer,verified,interval,প্রতি ৩ দিনে,True
+chili_fruit_borer,verified,amount,এক কেজি মেহগনির বীজ,True
+chili_fruit_borer,verified,amount,পাঁচ লিটার পানিতে,True
+chili_fruit_borer,verified,interval,চার-পাঁচ দিন,True
+chili_fruit_borer,verified,amount,২০ গ্রাম সাবান,True
+chili_fruit_borer,verified,amount,পাঁচ গ্রাম সোহাগা,True
+chili_fruit_borer,verified,interval,২০ মিনিট,True
+chili_fruit_borer,verified,amount,পাঁচ গুণ পানিসহ,True
+chili_fruit_borer,verified,amount,শতকরা ১০ ভাগের,True
+chili_fruit_borer,verified,product,নিমবিসিডিন,True
+chili_fruit_borer,verified,product,ডায়াজিনন,True
+chili_fruit_borer,verified,product,"সাইপারমেথ্রিন,",True
+chili_fruit_borer,verified,product,ডেল্টামেথ্রিন,True
+chili_fruit_borer,verified,product,সাইপারমেথ্রিন+প্রপিনোফস,True
+chili_fruit_borer,verified,product,স্পিনোস্যাড,True
+chili_anthracnose,raw,interval,৫-৮ দিন,False
+chili_anthracnose,raw,amount,প্রতি কেজি বীজে ২.৫ গ্রাম,False
+chili_anthracnose,raw,amount,প্রতি লিটার পানিতে,False
+chili_anthracnose,raw,amount,০.৫ মিলিলিটার,False
+chili_anthracnose,raw,interval,১০ দিন পর পর,False
+chili_anthracnose,raw,product,প্রোভেক্স-২০০,False
+chili_anthracnose,raw,product,ব্যভিস্টিন,False
+chili_anthracnose,raw,product,প্রোপাকোনাজল,False
+chili_anthracnose,raw,product,টিল্ট ২৫০ ইসি,False
+chili_anthracnose,fixed,interval,৫-৮ দিন,True
+chili_anthracnose,fixed,amount,প্রতি কেজি বীজে ২.৫ গ্রাম,False
+chili_anthracnose,fixed,amount,প্রতি লিটার পানিতে,True
+chili_anthracnose,fixed,amount,০.৫ মিলিলিটার,True
+chili_anthracnose,fixed,interval,১০ দিন পর পর,True
+chili_anthracnose,fixed,product,প্রোভেক্স-২০০,True
+chili_anthracnose,fixed,product,ব্যভিস্টিন,True
+chili_anthracnose,fixed,product,প্রোপাকোনাজল,True
+chili_anthracnose,fixed,product,টিল্ট ২৫০ ইসি,True
+chili_anthracnose,verified,interval,৫-৮ দিন,True
+chili_anthracnose,verified,amount,প্রতি কেজি বীজে ২.৫ গ্রাম,True
+chili_anthracnose,verified,amount,প্রতি লিটার পানিতে,True
+chili_anthracnose,verified,amount,০.৫ মিলিলিটার,True
+chili_anthracnose,verified,interval,১০ দিন পর পর,True
+chili_anthracnose,verified,product,প্রোভেক্স-২০০,True
+chili_anthracnose,verified,product,ব্যভিস্টিন,True
+chili_anthracnose,verified,product,প্রোপাকোনাজল,True
+chili_anthracnose,verified,product,টিল্ট ২৫০ ইসি,True
+chili_mite,raw,amount,১% ইউরিয়া,False
+chili_mite,raw,amount,১০ লিটার পানিতে ১০০ গ্রাম ইউরিয়া,False
+chili_mite,raw,interval,৭ দিন পর ২য় বার,False
+chili_mite,raw,amount,প্রতি ১০ লিটার পানিতে ২০ গ্রাম,False
+chili_mite,raw,interval,৩ দিন পর ২য় বার,False
+chili_mite,raw,interval,৭ দিন পর ৩য় বার,False
+chili_mite,raw,product,থিয়োভিট,False
+chili_mite,raw,product,ক্যালথেন,False
+chili_mite,raw,product,ভার্টিমেক,False
+chili_mite,raw,product,ওমাইট,False
+chili_mite,fixed,amount,১% ইউরিয়া,True
+chili_mite,fixed,amount,১০ লিটার পানিতে ১০০ গ্রাম ইউরিয়া,True
+chili_mite,fixed,interval,৭ দিন পর ২য় বার,True
+chili_mite,fixed,amount,প্রতি ১০ লিটার পানিতে ২০ গ্রাম,False
+chili_mite,fixed,interval,৩ দিন পর ২য় বার,True
+chili_mite,fixed,interval,৭ দিন পর ৩য় বার,False
+chili_mite,fixed,product,থিয়োভিট,True
+chili_mite,fixed,product,ক্যালথেন,False
+chili_mite,fixed,product,ভার্টিমেক,True
+chili_mite,fixed,product,ওমাইট,True
+chili_mite,verified,amount,১% ইউরিয়া,True
+chili_mite,verified,amount,১০ লিটার পানিতে ১০০ গ্রাম ইউরিয়া,True
+chili_mite,verified,interval,৭ দিন পর ২য় বার,True
+chili_mite,verified,amount,প্রতি ১০ লিটার পানিতে ২০ গ্রাম,True
+chili_mite,verified,interval,৩ দিন পর ২য় বার,True
+chili_mite,verified,interval,৭ দিন পর ৩য় বার,True
+chili_mite,verified,product,থিয়োভিট,True
+chili_mite,verified,product,ক্যালথেন,True
+chili_mite,verified,product,ভার্টিমেক,True
+chili_mite,verified,product,ওমাইট,True
+tomato_fruit_borer,raw,amount,বিঘা প্রতি ১৫টি ফাঁদ,False
+tomato_fruit_borer,raw,amount,হেক্টর প্রতি ১ গ্রাম,False
+tomato_fruit_borer,raw,amount,১ বাংকার,False
+tomato_fruit_borer,raw,amount,৮০০-১২০০,False
+tomato_fruit_borer,raw,amount,০.৪গ্রাম প্রতি লিটার,False
+tomato_fruit_borer,raw,amount,১মিঃলিঃ প্রতি লিটার,False
+tomato_fruit_borer,raw,amount,প্রতি লিটার পানিতে ১ গ্রাম,False
+tomato_fruit_borer,raw,product,ট্রাইকোগ্রামা কাইলোনিজ,False
+tomato_fruit_borer,raw,product,ব্রাকন হেবিটর,False
+tomato_fruit_borer,raw,product,ফ্লুবানডায়ামাইড,False
+tomato_fruit_borer,raw,product,সাইপারমেথ্রিন,False
+tomato_fruit_borer,raw,product,রিপকর্ড,False
+tomato_fruit_borer,raw,product,সিমবুশ,False
+tomato_fruit_borer,raw,product,ইমামেকটিন বেনজোয়েট,False
+tomato_fruit_borer,raw,product,প্রোক্লেম,False
+tomato_fruit_borer,fixed,amount,বিঘা প্রতি ১৫টি ফাঁদ,True
+tomato_fruit_borer,fixed,amount,হেক্টর প্রতি ১ গ্রাম,True
+tomato_fruit_borer,fixed,amount,১ বাংকার,True
+tomato_fruit_borer,fixed,amount,৮০০-১২০০,True
+tomato_fruit_borer,fixed,amount,০.৪গ্রাম প্রতি লিটার,True
+tomato_fruit_borer,fixed,amount,১মিঃলিঃ প্রতি লিটার,True
+tomato_fruit_borer,fixed,amount,প্রতি লিটার পানিতে ১ গ্রাম,True
+tomato_fruit_borer,fixed,product,ট্রাইকোগ্রামা কাইলোনিজ,True
+tomato_fruit_borer,fixed,product,ব্রাকন হেবিটর,True
+tomato_fruit_borer,fixed,product,ফ্লুবানডায়ামাইড,True
+tomato_fruit_borer,fixed,product,সাইপারমেথ্রিন,True
+tomato_fruit_borer,fixed,product,রিপকর্ড,False
+tomato_fruit_borer,fixed,product,সিমবুশ,True
+tomato_fruit_borer,fixed,product,ইমামেকটিন বেনজোয়েট,True
+tomato_fruit_borer,fixed,product,প্রোক্লেম,True
+tomato_fruit_borer,verified,amount,বিঘা প্রতি ১৫টি ফাঁদ,True
+tomato_fruit_borer,verified,amount,হেক্টর প্রতি ১ গ্রাম,True
+tomato_fruit_borer,verified,amount,১ বাংকার,True
+tomato_fruit_borer,verified,amount,৮০০-১২০০,True
+tomato_fruit_borer,verified,amount,০.৪গ্রাম প্রতি লিটার,True
+tomato_fruit_borer,verified,amount,১মিঃলিঃ প্রতি লিটার,True
+tomato_fruit_borer,verified,amount,প্রতি লিটার পানিতে ১ গ্রাম,True
+tomato_fruit_borer,verified,product,ট্রাইকোগ্রামা কাইলোনিজ,True
+tomato_fruit_borer,verified,product,ব্রাকন হেবিটর,True
+tomato_fruit_borer,verified,product,ফ্লুবানডায়ামাইড,True
+tomato_fruit_borer,verified,product,সাইপারমেথ্রিন,True
+tomato_fruit_borer,verified,product,রিপকর্ড,True
+tomato_fruit_borer,verified,product,সিমবুশ,True
+tomato_fruit_borer,verified,product,ইমামেকটিন বেনজোয়েট,True
+tomato_fruit_borer,verified,product,প্রোক্লেম,True
+tomato_anthracnose,raw,amount,প্রতি কেজি বীজের জন্য ২.৫ গ্রাম,False
+tomato_anthracnose,raw,amount,(২০%),False
+tomato_anthracnose,raw,amount,(৮%),False
+tomato_anthracnose,raw,amount,১মিলিঃ প্রতি লিটার,False
+tomato_anthracnose,raw,amount,২গ্রাম প্রতি লিটার,False
+tomato_anthracnose,raw,product,কার্বেন্ডাজিম,False
+tomato_anthracnose,raw,product,প্রোভ্যাক্স,False
+tomato_anthracnose,raw,product,অ্যাজোক্সিট্রোবিন,False
+tomato_anthracnose,raw,product,সাইপ্রোকোনাজোল,False
+tomato_anthracnose,raw,product,কপার হাইড্রোক্সাইড,False
+tomato_anthracnose,fixed,amount,প্রতি কেজি বীজের জন্য ২.৫ গ্রাম,True
+tomato_anthracnose,fixed,amount,(২০%),True
+tomato_anthracnose,fixed,amount,(৮%),True
+tomato_anthracnose,fixed,amount,১মিলিঃ প্রতি লিটার,True
+tomato_anthracnose,fixed,amount,২গ্রাম প্রতি লিটার,True
+tomato_anthracnose,fixed,product,কার্বেন্ডাজিম,False
+tomato_anthracnose,fixed,product,প্রোভ্যাক্স,True
+tomato_anthracnose,fixed,product,অ্যাজোক্সিট্রোবিন,True
+tomato_anthracnose,fixed,product,সাইপ্রোকোনাজোল,True
+tomato_anthracnose,fixed,product,কপার হাইড্রোক্সাইড,True
+tomato_anthracnose,verified,amount,প্রতি কেজি বীজের জন্য ২.৫ গ্রাম,True
+tomato_anthracnose,verified,amount,(২০%),True
+tomato_anthracnose,verified,amount,(৮%),True
+tomato_anthracnose,verified,amount,১মিলিঃ প্রতি লিটার,True
+tomato_anthracnose,verified,amount,২গ্রাম প্রতি লিটার,True
+tomato_anthracnose,verified,product,কার্বেন্ডাজিম,True
+tomato_anthracnose,verified,product,প্রোভ্যাক্স,True
+tomato_anthracnose,verified,product,অ্যাজোক্সিট্রোবিন,True
+tomato_anthracnose,verified,product,সাইপ্রোকোনাজোল,True
+tomato_anthracnose,verified,product,কপার হাইড্রোক্সাইড,True
